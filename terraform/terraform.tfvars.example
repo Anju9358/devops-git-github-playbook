@@ -1,0 +1,3 @@
+# Copy to terraform.tfvars (which is git-ignored) and edit
+region      = "ap-south-1"
+environment = "dev"

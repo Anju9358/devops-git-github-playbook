@@ -1,0 +1,12 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      APP_ENV: dev
+    env_file:
+      - ../.env   # local only, never committed
+    restart: unless-stopped

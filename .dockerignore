@@ -1,0 +1,6 @@
+.git
+.env
+terraform
+kubernetes
+helm
+**/__pycache__

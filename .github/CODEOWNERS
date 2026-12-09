@@ -1,0 +1,11 @@
+# Replace @your-org/... with real GitHub users or teams.
+# The last matching pattern wins.
+
+*                    @your-org/devops-team
+/application/        @your-org/dev-team
+/terraform/          @your-org/platform-team
+/kubernetes/         @your-org/platform-team
+/helm/               @your-org/platform-team
+/docker/             @your-org/devops-team
+/scripts/            @your-org/devops-team
+/.github/            @your-org/devops-team

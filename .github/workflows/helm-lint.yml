@@ -1,0 +1,14 @@
+name: Helm and K8s Lint
+
+on:
+  pull_request:
+    paths: ["helm/**", "kubernetes/**"]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+      - run: helm lint helm/enterprise-app
+      - run: helm template test helm/enterprise-app > /dev/null
