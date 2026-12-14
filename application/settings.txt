@@ -1,2 +1,4 @@
-timeout=60
+<<<<<<< HEAD
+timeout=45
+>>>>>>> hotfix/fix-timeout
 log_level=info
