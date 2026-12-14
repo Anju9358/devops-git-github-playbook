@@ -1,1 +1,3 @@
-def login(): return 'login placeholders'
+<<<<<<< HEAD
+def login(): return 'login placeholder'
+>>>>>>> develop
